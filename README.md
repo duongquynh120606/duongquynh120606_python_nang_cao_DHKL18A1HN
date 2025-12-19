@@ -1,1 +1,2 @@
-# duongquynh120606_python_nang_cao_DHKL18A1HN
+# Dương Văn Quỳnh  - DHKL18A1HN - 2417460058 -
+# Kho nộp bài tập Python nâng cao
